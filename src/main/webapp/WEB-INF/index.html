@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>RikkeiMall International</title>
+</head>
+<body>
+<header>
+    <nav>
+        <a th:href="@{/(lang=vi)}">Tiếng Việt</a> |
+        <a th:href="@{/(lang=ja)}">Tiếng Nhật</a> |
+        <a th:href="@{/(lang=ko)}">Tiếng Hàn</a> |
+        <a th:href="@{/(lang=en)}">English</a>
+    </nav>
+</header>
+
+<main>
+    <h1 th:text="#{site.hello}">Xin chào</h1>
+    <p>
+        <span th:text="#{site.cart}">Giỏ hàng</span>: 0 items
+    </p>
+    <div class="alert alert-info">
+        <strong th:text="#{site.promo}">Khuyến mãi</strong>: Giảm giá 50% cho thành viên mới!
+    </div>
+</main>
+</body>
+</html>
